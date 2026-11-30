@@ -131,7 +131,7 @@ export default function Home() {
               <div className="tile stat">
                 <span className="tile-label">Georgia Tech · B.S. Computer Science</span>
                 <span className="stat-value">4.0</span>
-                <span className="stat-caption">GPA · graduating Dec 2027</span>
+                <span className="stat-caption">GPA · graduating May 2028</span>
               </div>
               <div className="tile stat">
                 <span className="tile-label">MARTA Tracker</span>
