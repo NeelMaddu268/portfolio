@@ -19,15 +19,14 @@ export const featuredProjects = [
   },
   {
     slug: 'contour',
-    label: 'iOS · In progress',
+    label: 'iOS · GT iOS Club',
     title: 'Contour',
-    summary: 'On-device iOS app that guides blind and low-vision users to buttons on unfamiliar appliance panels.',
-    tech: ['Swift', 'SwiftUI', 'Vision', 'Core Haptics'],
+    summary: 'iOS app built to guide blind and low-vision users to buttons on unfamiliar appliance panels with sound, speech and haptics.',
+    tech: ['Swift', 'Vision', 'ARKit', 'Core Haptics'],
     images: [
       { src: '/projects/contour/tracking.jpg', alt: 'Guiding a finger to a button', width: 402, height: 874, kind: 'phone' },
-      { src: '/projects/contour/chart.jpg', alt: 'Exploring a chart by touch', width: 403, height: 874, kind: 'phone' },
     ],
-    mediaCaption: 'Design mockups',
+    mediaCaption: 'Early design mockup',
   },
   {
     slug: 'hidden-quakes',
@@ -64,6 +63,12 @@ export const featuredProjects = [
 ];
 
 export const smallProjects = [
+  {
+    slug: 'reach',
+    title: 'Reach',
+    description: "iPhone app that guides a blind user's hand to an object on a table, using LiDAR depth to tell a touch from a hover. Built with two teammates at Hacklanta '26.",
+    tech: 'Swift · ARKit · LiDAR · Vision · Gemini API',
+  },
   {
     slug: 'multimodal-search',
     title: 'Multimodal AI Search',
