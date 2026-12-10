@@ -64,12 +64,6 @@ export const featuredProjects = [
 
 export const smallProjects = [
   {
-    slug: 'reach',
-    title: 'Reach',
-    description: "iPhone app that guides a blind user's hand to an object on a table, using LiDAR depth to tell a touch from a hover. Built with two teammates at Hacklanta '26.",
-    tech: 'Swift · ARKit · LiDAR · Vision · Gemini API',
-  },
-  {
     slug: 'multimodal-search',
     title: 'Multimodal AI Search',
     description: 'Search 8,091 photos by text, image, or both with SigLIP 2. First result in about 0.3 s on a free Hugging Face Space.',

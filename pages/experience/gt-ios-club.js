@@ -44,10 +44,10 @@ export default function GTIOSClub() {
         </p>
         <ul>
           <li>Restructured the shared Swift codebase for 3 sub-teams and 12 parallel lanes, and fixed its isolation rule so every lane could test against shared mocks instead of waiting on another.</li>
-          <li>Placed 16 junior developers onto sub-teams so everyone got their first or second choice.</li>
+          <li>With the other Tech Lead, placed 16 junior developers onto sub-teams.</li>
           <li>Helped maintain the team&apos;s CI, wrote its debug tooling scripts, and moved every package, the app, and CI to Xcode 27 and iOS 27.</li>
           <li>Opened 36 of the repo&apos;s 107 issues, most of them lane tasks for the Surface Understanding sub-team, and reviewed and merged pull requests from all three sub-teams.</li>
-          <li>Assembled the Demo Day build and wrote 111 of the 229 non-merge commits on main from October 5 on.</li>
+          <li>Assembled the final build and wrote 111 of the 229 non-merge commits on main from October 5 on.</li>
         </ul>
 
         <NextLink href="/experience/gtri-cipher-lab" title="Software Engineer Intern" prefix="Next role" />

@@ -18,7 +18,6 @@ export default function Contour() {
             { label: 'Role', value: 'Tech Lead, Aug – Dec 2026' },
             { label: 'Team', value: 'GT iOS Club, 20+' },
             { label: 'When', value: 'Fall 2026' },
-            { label: 'Status', value: 'Shown at Demo Day, Dec 2, 2026' },
           ]}
           links={[{ label: 'GitHub', href: 'https://github.com/gtiosclub/contour' }]}
         />
@@ -51,7 +50,7 @@ export default function Contour() {
           <li>Surface understanding turns a camera frame into a map of the panel outline, button locations, and labels, using Vision rectangle detection and text recognition. A keypad reader fits the digits it can read to a keypad grid, places all ten digit keys, then looks for Start next to the keypad.</li>
           <li>Tracking follows the panel and your fingertip frame by frame, combining ARKit world tracking, OpenCV feature matching, and Vision hand-pose detection.</li>
           <li>Feedback uses haptics, earcons, and recorded voice lines to steer your finger and announce success or lost tracking.</li>
-          <li>Speech recognition, scanning, and tracking run on the phone. The build also has an optional cloud planner (OpenAI, behind a Firebase function) for open-ended requests the phone can&apos;t plan. It receives only the spoken request and the button labels, never images, and it wasn&apos;t part of the live demo.</li>
+          <li>Speech recognition, scanning, and tracking run on the phone. The build also has an optional cloud planner (OpenAI, behind a Firebase function) for open-ended requests the phone can&apos;t plan. It receives only the spoken request and the button labels, never images.</li>
         </ul>
 
         <h2>Building it in parallel</h2>
@@ -66,14 +65,9 @@ export default function Contour() {
           <li>Wired the panel detector, button detector, and label reader into the live scan, and built the keypad reader.</li>
           <li>Built the voice request flow, on teammates&apos; speech setup and button matcher, and multi-step cook times.</li>
           <li>Connected the app to the optional cloud planner with Firebase App Check, on top of a teammate&apos;s planner framework.</li>
-          <li>Assembled the Demo Day build, merging teammates&apos; interface, tracking, and guidance work, and tuned guidance from tests on the Demo Day microwave. Built a debug recorder for pulling guidance traces off the phone.</li>
+          <li>Assembled the final build, merging teammates&apos; interface, tracking, and guidance work, and tuned guidance from tests on a real microwave. Built a debug recorder for pulling guidance traces off the phone.</li>
           <li>Wrote 111 of the 229 non-merge commits on main from October 5 on.</li>
         </ul>
-
-        <h2>Demo Day</h2>
-        <p>
-          The Demo Day build came together on November 30 and was tested that night on the Demo Day microwave, including a spoken cook time. Teammates and I kept tuning tracking and guidance until the night before Demo Day, and the team showed it at the iOS Club&apos;s Demo Day on December 2, 2026.
-        </p>
 
         <NextLink href="/projects/hidden-quakes" title="Hidden Quakes" />
       </CaseStudyLayout>

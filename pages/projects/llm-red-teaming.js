@@ -91,7 +91,7 @@ export default function LLMRedTeaming() {
           ]}
         />
 
-        <NextLink href="/projects/reach" title="Reach" />
+        <NextLink href="/projects/multimodal-search" title="Multimodal AI Search" />
       </CaseStudyLayout>
     </>
   );
