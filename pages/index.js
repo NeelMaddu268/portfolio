@@ -25,7 +25,7 @@ const experience = [
     org: 'CIPHER Lab, GTRI',
     date: 'May 2026 – Present',
     slug: 'gtri-cipher-lab',
-    summary: 'NLP pipelines over 60K+ records and red-teaming of 15 agentic LLM setups.',
+    summary: 'NLP pipelines over 60K+ records, red-teaming of 15 agentic LLM setups, and attack-and-defense testbeds for model predictive control.',
   },
   {
     role: 'Undergraduate Researcher',
@@ -37,16 +37,9 @@ const experience = [
   {
     role: 'Tech Lead',
     org: 'Georgia Tech iOS Club',
-    date: 'Aug 2025 – Present',
+    date: 'Aug 2025 – Dec 2026',
     slug: 'gt-ios-club',
-    summary: 'Tech Lead since Aug 2026. Co-lead the 20+ developer team building Contour.',
-  },
-  {
-    role: 'Director of Technology',
-    org: 'GTPoker',
-    date: 'Oct 2026 – Present',
-    slug: 'gtpoker',
-    summary: "Lead GTAlgoPoker, the club's Hold'em bot league, rebuilt on S3, CloudFront, Lambda and Aurora.",
+    summary: 'Tech Lead from Aug to Dec 2026. Co-led the 20+ developer team that built Contour.',
   },
 ];
 
@@ -55,7 +48,7 @@ const skills = {
   'ML & AI': 'PyTorch, TensorFlow, scikit-learn, FAISS, NLP, LLM Evaluation, Graph Analytics',
   'iOS Development': 'SwiftUI, SwiftData, App Intents, Core ML, Vision, WidgetKit, MVVM',
   'Frameworks & Libraries': 'FastAPI, Node.js, React, Next.js, Streamlit, pandas, NumPy',
-  'Data & Infrastructure': 'AWS (S3, CloudFront, Lambda, Aurora, Fargate), MySQL, MongoDB, SQLite, Firebase, Docker, Git, GitHub Actions, Jenkins, CI/CD',
+  'Data & Infrastructure': 'MySQL, MongoDB, SQLite, Firebase, Docker, Git, GitHub Actions, Jenkins, CI/CD',
 };
 
 const markFromHome = () => {
@@ -108,7 +101,7 @@ export default function Home() {
                 <span className="tile-label"><span className="label-accent">Incoming SDE Intern at Amazon</span> · CS @ Georgia Tech</span>
                 <h1 className="hero-title">I build AI security tools and iOS apps.</h1>
                 <p className="hero-body">
-                  Software engineer intern at GTRI&apos;s CIPHER Lab, evaluating agentic LLMs against adversarial attacks. Tech Lead of the 20+ person iOS Club team building Contour.
+                  <strong>Incoming SDE intern at Amazon</strong>, starting January 2027. Right now I&apos;m a software engineer intern at GTRI&apos;s CIPHER Lab, evaluating agentic LLMs against adversarial attacks and building attack-and-defense testbeds for model predictive control systems.
                 </p>
                 <div className="hero-actions">
                   <a href={RESUME_HREF} target="_blank" rel="noopener noreferrer" className="pill pill-accent">Download resume</a>
