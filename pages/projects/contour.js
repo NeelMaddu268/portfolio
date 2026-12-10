@@ -32,9 +32,14 @@ export default function Contour() {
 
         <Media
           items={[
-            { src: '/projects/contour/tracking.jpg', width: 402, height: 874, cap: 'Tracking a finger to the START button' },
+            {
+              src: '/projects/contour/tracking.jpg',
+              alt: 'Early design mockup of Contour guiding a finger to the START button',
+              width: 402,
+              height: 874,
+              cap: 'Early design mockup',
+            },
           ]}
-          caption="Early design mockup"
         />
 
         <h2>The problem with flat panels</h2>
